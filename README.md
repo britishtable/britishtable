@@ -11,7 +11,7 @@ into a full week. Study Lab turns notes into flashcards and quizzes.
 *Flutter · Drift/SQLCipher · Supabase · RevenueCat* · [studenttrove.co.za](https://studenttrove.co.za/)
 
 **[KaapSpoor](https://github.com/britishtable/KaapSpoor)**: a hiking app for the Western Cape,
-built to stay open on the trail. 184 routes across 28 areas on a contour map, drawn route lines
+built to stay open on the trail. 184 routes catalogued, starting with 133 around Cape Town on a contour map, drawn route lines
 with elevation profiles, and an app → API contract that CI keeps in sync. *In active development.*
 *SvelteKit · TypeScript · MapLibre · Spring Boot · PostGIS · Python* · [web preview](https://britishtable.github.io/KaapSpoor/)
 
@@ -29,4 +29,3 @@ organise them by day, and plan offline. No account, nothing to configure.
 
 Flutter/Dart · TypeScript · Svelte/SvelteKit · React · Java/Spring Boot · Python · PostgreSQL/PostGIS · SQLite
 
-<!-- Add once live: 🌐 [keeganjoubert.com](https://keeganjoubert.com) -->
