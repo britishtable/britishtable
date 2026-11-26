@@ -15,7 +15,7 @@ product management.
   <tr>
     <td width="96" align="center" valign="top">
       <a href="https://github.com/britishtable/student-trove"><img src="assets/studenttrove.png" width="64" height="64" alt="Student Trove icon"></a><br>
-      <img src="assets/studylab.png" width="40" height="40" alt="Study Lab icon">
+      <img src="assets/studylab.png" width="64" height="64" alt="Study Lab icon">
     </td>
     <td valign="top">
       <a href="https://github.com/britishtable/student-trove"><b>Student Trove</b></a>: two study apps on Google Play, used by students to run their semester<br>
