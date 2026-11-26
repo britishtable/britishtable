@@ -7,6 +7,7 @@ I'm a full-stack developer in Cape Town who builds products end to end: finding 
 deciding what's worth building, then shipping it to real users. Long term, I'm heading toward
 product management.
 
+<a href="https://keeganjoubert.com"><img src="https://img.shields.io/badge/Website-keeganjoubert.com-e9a37f?logo=googlechrome&logoColor=white" alt="keeganjoubert.com"></a>
 <a href="https://www.linkedin.com/in/keegan-joubert-63a209301"><img src="https://img.shields.io/badge/LinkedIn-Keegan_Joubert-0A66C2?logo=linkedin&logoColor=white" alt="Keegan Joubert on LinkedIn"></a>
 
 ### What I've shipped
