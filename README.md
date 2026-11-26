@@ -28,7 +28,7 @@ product management.
     </td>
   </tr>
   <tr>
-    <td width="96" align="center" valign="top">
+    <td width="96" align="center" valign="middle">
       <a href="https://github.com/britishtable/KaapSpoor"><img src="assets/kaapspoor.svg" width="64" height="64" alt="KaapSpoor icon"></a>
     </td>
     <td valign="top">
@@ -43,7 +43,7 @@ product management.
     </td>
   </tr>
   <tr>
-    <td width="96" align="center" valign="top">
+    <td width="96" align="center" valign="middle">
       <a href="https://github.com/britishtable/TrekBoard"><img src="assets/trekboard.svg" width="64" height="64" alt="TrekBoard icon"></a>
     </td>
     <td valign="top">
