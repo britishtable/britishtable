@@ -1,5 +1,3 @@
-## Hi, I'm Keegan 👋
-
 I'm a full-stack developer in Cape Town who builds products end to end: finding the problem,
 deciding what's worth building, then shipping it to real users. Long term, I'm heading toward
 product management.
