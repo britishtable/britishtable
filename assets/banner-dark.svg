@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <rect width="1200" height="240" rx="24" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="24" fill="none" stroke="#3d444d"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="112" font-size="64" font-weight="700" fill="#f0f6fc">Keegan Joubert</text>
+    <text x="66" y="164" font-size="28" fill="#9198a1">Full-stack developer · Cape Town, South Africa</text>
+  </g>
+  <g transform="translate(896,64)">
+    <rect width="112" height="112" rx="26" fill="#f0dc78"/>
+    <rect x="52" y="0" width="112" height="112" rx="26" fill="#a8d8b0" opacity="0.95"/>
+    <rect x="104" y="0" width="112" height="112" rx="26" fill="#1971c2" opacity="0.95"/>
+    <rect x="156" y="0" width="112" height="112" rx="26" fill="#c4552b" opacity="0.95"/>
+  </g>
+</svg>
